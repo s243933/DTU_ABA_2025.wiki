@@ -7,7 +7,8 @@ things to do:
 - [ ] processing them into table
 
 ### recipe generator
-- [ ] LLM analysis of recipes to change the tables to say if the products are heat-proccessed
+- [ ] how to structure the table (products and if they are heat processed)
+- [ ] LLM analysis of recipes to change the tables to say if the products are heat-processed
 - [ ] model to choose the recipes
 
 
