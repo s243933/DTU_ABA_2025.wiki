@@ -6,6 +6,6 @@ DATA
 - [ ] scraping the data and processing them into table
 
 RECIPE GENERATOR
-- [ ] 
+- [ ] DD
 
 
