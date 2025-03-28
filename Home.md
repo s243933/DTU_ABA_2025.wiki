@@ -8,4 +8,5 @@ DATA
 RECIPE GENERATOR
 - [ ] DD
 
-
+input: ingredients with the option chosen if all of them have to be used or a part of them. For example divided by must-used products and optional.
+output: list of recipies
