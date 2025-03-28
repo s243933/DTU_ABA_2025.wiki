@@ -8,7 +8,9 @@ things to do:
 
 ### recipe generator
 - [ ] how to structure the table (products and if they are heat processed)
--- [ ] list of list for each ingredient and if it's heat proccesed
+- [ ] Main point
+  - [ ] list of list for each ingredient and if it's heat proccesed
+
 - [ ] LLM analysis of recipes to change the tables to say if the products are heat-processed
 - [ ] model to choose the recipes
 
