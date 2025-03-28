@@ -12,7 +12,6 @@ things to do:
 - [ ] model to choose the recipes
 
 
-
 ### general idea
 input: ingredients with the option chosen if all of them have to be used or a part of them. For example divided by must-used products and optional.
 output: list of recipes
