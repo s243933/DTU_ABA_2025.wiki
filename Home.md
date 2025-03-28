@@ -3,10 +3,13 @@ Welcome to the DTU_ABA_2025 wiki!
 things to do:
 
 ### data
-- [ ] scraping the data and processing them into table
+- [ ] scraping the data
+- [ ] processing them into table
 
 ### recipe generator
-- [ ] DD
+- [ ] LLM analysis of recipes to change the tables to say if the products are heat-proccessed
+- [ ] model to choose the recipes
+
 
 
 ### general idea
