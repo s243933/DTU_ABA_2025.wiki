@@ -9,6 +9,8 @@ things to do:
 ### recipe generator
 - [ ] how to structure the table (products and if they are heat processed)
   - [ ] list of list for each ingredient and if it's heat processed
+  - [ ] country label, vegan/ vegetarian label
+
 
 - [ ] LLM analysis of recipes to change the tables to say if the products are heat-processed
 - [ ] model to choose the recipes
@@ -18,6 +20,10 @@ things to do:
 
 creating the table and info about being preheated
 choosing the recipe based on the info ab ingredients and if they are preheated
+
+lables:
+country label
+vegan/vegeretian label
 
 
 ### general idea
