@@ -2,4 +2,6 @@ Welcome to the DTU_ABA_2025 wiki!
 
 things to do:
 
-- [ ] dddd
+- [ ] scraping the data and processing them into table
+
+
