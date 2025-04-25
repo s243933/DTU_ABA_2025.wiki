@@ -1,6 +1,9 @@
-Welcome to the DTU_ABA_2025 wiki!
+Things to get done:
+- [ ] Executive summary (PDF 1 page) > Fie starts and we finish on Friday the 2nd together
+- [ ] Technical report (in a notebook) > Once the code is finished, then Raquel will do this
+- [ ] Statement of individual contributions (PDF) > We do together on Friday the 2nd
 
-things to do:
+***
 
 ### data
 - [ ] scraping the data
